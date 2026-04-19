@@ -1,0 +1,169 @@
+STUDENT PERFORMANCE STATISTICAL ANALYSIS REPORT
+
+------------------------------------------------------------
+
+1. DATASET OVERVIEW
+
+------------------------------------------------------------
+
+Total Students: 395
+
+Total Features: 37
+
+Dataset contains academic, demographic, and social attributes of Math students.
+
+2. BASIC STATISTICS
+
+------------------------------------------------------------
+
+studytime:
+
+Mean: 2.0354430379746837
+
+Median: 2
+
+Mode: 2
+
+Min: 1
+
+Max: 4
+
+absences:
+
+Mean: 5.708860759493671
+
+Median: 4
+
+Mode: 0
+
+Min: 0
+
+Max: 75
+
+G1:
+
+Mean: 10.90886075949367
+
+Median: 11
+
+Mode: 10
+
+Min: 3
+
+Max: 19
+
+G2:
+
+Mean: 10.713924050632912
+
+Median: 11
+
+Mode: 9
+
+Min: 0
+
+Max: 19
+
+G3:
+
+Mean: 10.415189873417722
+
+Median: 11
+
+Mode: 10
+
+Min: 0
+
+Max: 20
+
+StudyEfficiency:
+
+Mean: 6.037974683544305
+
+Median: 5.0
+
+Mode: 5.0
+
+Min: 0.0
+
+Max: 19.0
+
+3. GRADE DISTRIBUTION
+
+------------------------------------------------------------
+
+Fail (<10): 130
+
+Pass (10-15): 225
+
+Good (16-20): 40
+
+4. GROUP ANALYSIS
+
+------------------------------------------------------------
+
+By School:
+
+GP -> Avg G3: 10.489971346704872
+
+MS -> Avg G3: 9.847826086956522
+
+By Gender:
+
+F -> Avg G3: 9.966346153846153
+
+M -> Avg G3: 10.914438502673796
+
+By Family Education Level:
+
+Low -> Avg G3: 8.829268292682928
+
+Medium -> Avg G3: 9.74074074074074
+
+High -> Avg G3: 11.322916666666666
+
+5. GRADE IMPROVEMENT SUMMARY
+
+------------------------------------------------------------
+
+Students who Improved (G3 > G1): 143
+
+Students who Declined (G3 < G1): 159
+
+Students with No Change (G3 = G1): 93
+
+Average Grade Change (G3 - G1): -0.49
+
+6. KEY INSIGHTS
+
+------------------------------------------------------------
+
+- Majority of students fall in the pass range (10-15).
+
+- Students from GP school perform slightly better than MS school.
+
+- Male students show slightly higher average grades than female students.
+
+- Higher parental education is strongly associated with better academic performance.
+
+- Some students have very high absences (up to 75), which may negatively impact grades.
+
+- StudyEfficiency indicates how effectively students convert study time into grades.
+
+- Students with both prior failures and high absences form the highest-risk group.
+
+7. CONCLUSION
+
+------------------------------------------------------------
+
+This analysis shows that academic performance is shaped by multiple factors including
+study time, parental education, attendance, and family support.
+
+Improving study consistency and reducing absenteeism can meaningfully improve outcomes.
+
+Family education background and active family support also play a significant role
+in determining how well students perform in their final grade (G3).
+
+============================================================
+
+END OF REPORT
